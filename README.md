@@ -2,6 +2,12 @@
 
 > **Conecta. Comunica. Respeta.**
 
+## 🌐 Usar la app en línea (iPhone, Android y PC)
+
+**[Abrir RappoLink en el navegador](https://1225100392cgvr-cell.github.io/RappoLink/)**
+
+En iPhone: ábrelo en **Safari** → botón **Compartir** → **Agregar a inicio** para tenerla como app.
+
 ## 📲 Descargar la app (Android)
 
 **[Descargar RappoLink.apk](https://github.com/1225100392cgvr-cell/RappoLink/raw/main/apk/RappoLink.apk)**
