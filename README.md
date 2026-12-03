@@ -2,6 +2,16 @@
 
 > **Conecta. Comunica. Respeta.**
 
+## 📲 Descargar la app (Android)
+
+**[Descargar RappoLink.apk](https://github.com/1225100392cgvr-cell/RappoLink/raw/main/apk/RappoLink.apk)**
+
+1. Abre el enlace desde tu celular Android y descarga el archivo.
+2. Ábrelo y, si Android lo pide, permite *instalar apps de origen desconocido*.
+3. Entra con una de las cuentas de prueba (hay botones de relleno en el login).
+
+> Solo para Android. La app se conecta a la base de datos en Supabase, así que necesita internet.
+
 ## 1. Descripción breve
 
 RappoLink es una app móvil (Flutter) de comunicación académica entre **alumnos y docentes** de una institución.
