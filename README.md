@@ -2,6 +2,18 @@
 
 > **Conecta. Comunica. Respeta.**
 
+## 🎬 Demo del proyecto (Actividad 16)
+
+Video de 1:42 min con los **3 roles**, cada uno con inicio y cierre de sesión:
+
+**[▶ Ver video de la demo](demo/RappoLink_Demo_Actividad16.mp4)**
+
+| Rol | Actividad principal que se muestra |
+|---|---|
+| **Administrador** | Panel de control → Usuarios y roles → Gestión → crea una **nueva asignación** → cerrar sesión |
+| **Docente** (Carlos) | Dashboard → edita su **horario de atención** → bandeja de chats → queda *Fuera de horario* → cerrar sesión |
+| **Alumno** (Ángel) | Mis docentes → escribe al profesor fuera de horario → **mensaje programado** para el lunes 08:00 → cerrar sesión |
+
 ## 🌐 Usar la app en línea (iPhone, Android y PC)
 
 **[Abrir RappoLink en el navegador](https://1225100392cgvr-cell.github.io/RappoLink/)**
