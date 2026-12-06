@@ -6,7 +6,9 @@
 
 Video de 1:42 min con los **3 roles**, cada uno con inicio y cierre de sesión:
 
-**[▶ Ver video de la demo](demo/RappoLink_Demo_Actividad16.mp4)**
+https://github.com/user-attachments/assets/98d9de70-d39c-45d1-a1c5-d9f7a9da74ff
+
+¿No se reproduce? **[Descargar el video](demo/RappoLink_Demo_Actividad16.mp4)**
 
 | Rol | Actividad principal que se muestra |
 |---|---|
@@ -140,27 +142,20 @@ Guion sugerido: splash → login (mostrar error de validación) → registro con
 
 ## 6. Screenshots
 
-### Splashscreen
-![Splash](screenshots/01-splash.png)
+Capturas reales de la app en funcionamiento (versión web), una por pantalla principal de cada rol.
 
-### Autenticación
-![Login](screenshots/02-login.png)
-![Registro](screenshots/03-registro.png)
+### Inicio de sesión y Administrador
 
-### Dashboards
-![Dashboard Admin](screenshots/04-dashboard-admin.png)
-![Dashboard Docente](screenshots/05-dashboard-docente.png)
-![Dashboard Alumno](screenshots/06-dashboard-alumno.png)
+| <img src="https://github.com/user-attachments/assets/e62962bf-6b91-401b-9595-eedd92d29ca6" width="190" alt="Login con validación"><br><sub>Login con validación</sub> | <img src="https://github.com/user-attachments/assets/e215c42a-481f-4987-8119-da46ee10eb3a" width="190" alt="Panel de control"><br><sub>Panel de control</sub> | <img src="https://github.com/user-attachments/assets/c4617c78-2be9-4657-8d2e-0ca1c577474c" width="190" alt="Usuarios y roles"><br><sub>Usuarios y roles</sub> |
+| :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/8522ff2b-a3a1-4f6a-9115-b49f31219ed2" width="190" alt="Asignaciones activas"><br><sub>Asignaciones activas</sub> | <img src="https://github.com/user-attachments/assets/38a0b5f5-fd4a-4dc0-aef6-f78bb03d1003" width="190" alt="Formulario nueva asignación"><br><sub>Formulario nueva asignación</sub> | <img src="https://github.com/user-attachments/assets/02d3f1b5-ea22-4962-81e1-76d66f634573" width="190" alt="Asignación creada"><br><sub>Asignación creada</sub> |
 
-### Listas
-![Lista principal](screenshots/07-lista-principal.png)
-![Lista detalle](screenshots/08-lista-detalle.png)
-![Estado vacío](screenshots/09-lista-vacia.png)
+### Docente
 
-### Formularios
-![Formulario nuevo usuario](screenshots/10-formulario.png)
-![Formulario horario](screenshots/10b-formulario-horario.png)
+| <img src="https://github.com/user-attachments/assets/723c7628-5884-4a84-bbc3-7fdc5ce1451a" width="190" alt="Dashboard del docente"><br><sub>Dashboard del docente</sub> | <img src="https://github.com/user-attachments/assets/eefd8a1a-2c46-4d15-ae50-6dd85ecbef77" width="190" alt="Formulario de horario"><br><sub>Formulario de horario</sub> | <img src="https://github.com/user-attachments/assets/66e643d2-4068-49a3-b68f-c51d15e571d0" width="190" alt="Bandeja de chats"><br><sub>Bandeja de chats</sub> | <img src="https://github.com/user-attachments/assets/bbfad181-b7fd-467f-a48b-5ef855759038" width="190" alt="Ahora está fuera de horario"><br><sub>Ahora está fuera de horario</sub> |
+| :---: | :---: | :---: | :---: |
 
-### Evidencia funcional
-![Foto equipo](screenshots/11-foto-equipo.png)
-![Navegación](screenshots/12-navegacion.png)
+### Alumno
+
+| <img src="https://github.com/user-attachments/assets/95aaac3a-b62f-4dfd-8adb-91c8065be2ef" width="190" alt="Mis docentes y disponibilidad"><br><sub>Mis docentes y disponibilidad</sub> | <img src="https://github.com/user-attachments/assets/e82430a4-4311-4005-84e1-81e122606999" width="190" alt="Mensaje programado fuera de horario"><br><sub>Mensaje programado fuera de horario</sub> |
+| :---: | :---: |
