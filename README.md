@@ -16,6 +16,17 @@ https://github.com/user-attachments/assets/98d9de70-d39c-45d1-a1c5-d9f7a9da74ff
 | **Docente** (Carlos) | Dashboard → edita su **horario de atención** → bandeja de chats → queda *Fuera de horario* → cerrar sesión |
 | **Alumno** (Ángel) | Mis docentes → escribe al profesor fuera de horario → **mensaje programado** para el lunes 08:00 → cerrar sesión |
 
+## 🚀 Página oficial de descarga
+
+**[👉 https://1225100392cgvr-cell.github.io/mis-apps/rappolink/](https://1225100392cgvr-cell.github.io/mis-apps/rappolink/)**
+
+Página de presentación de RappoLink con sus características, capturas de pantalla y **dos botones de descarga**:
+
+| Botón | Para | Qué hace |
+|---|---|---|
+| **Descargar para Android** | Celulares Android | Descarga el instalador `RappoLink.apk` |
+| **Abrir en iPhone** | iPhone (Safari) y computadora | Abre la versión web; en iPhone se agrega a inicio como app |
+
 ## 🌐 Usar la app en línea (iPhone, Android y PC)
 
 **[Abrir RappoLink en el navegador](https://1225100392cgvr-cell.github.io/RappoLink/)**
