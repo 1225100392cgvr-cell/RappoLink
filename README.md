@@ -27,6 +27,44 @@ Página de presentación de RappoLink con sus características, capturas de pant
 | **Descargar para Android** | Celulares Android | Descarga el instalador `RappoLink.apk` |
 | **Abrir en iPhone** | iPhone (Safari) y computadora | Abre la versión web; en iPhone se agrega a inicio como app |
 
+## 📑 Documentación del Proyecto Final
+
+**Cliente:** Adriana Karina Ramírez Hernández — Docente de la materia de Administración, **EDUCEM** (San Luis de la Paz, Gto.)  
+**Integrante:** Cristopher Gerardo Villanueva Ramírez · **Docente revisor:** Anastacio Rodríguez García
+
+| Entregable | Enlace |
+|---|---|
+| 📊 Análisis de las pruebas con 10 usuarios (PDF) | [Ver en el repositorio](docs/Analisis_Pruebas_RappoLink.pdf) · [Ver en Drive](https://drive.google.com/file/d/1cty13998nS1kRk9Hl8Sua5ob_gjmg2_C/view) |
+| 📁 Evidencia en la nube de las pruebas (análisis + respuestas) | [Carpeta "Pruebas con usuarios - RappoLink"](https://drive.google.com/drive/folders/1yvoUPtb3SnqHmWykh7WnjfaWtDRr45j2) |
+| 📝 Encuesta aplicada (Google Forms) | [Abrir encuesta](https://docs.google.com/forms/d/e/1FAIpQLSdG1u2WjakAW8O4tjd1Yz3eBGOjHGBLjYlb-Yfe-l80aqg0wA/viewform) |
+| 🎥 Video del cliente | [Ver en YouTube](https://youtube.com/shorts/G__53n_Lorw?feature=share) |
+| ✉️ Carta de agradecimiento firmada por el cliente (formato CAEAM) | [Ver PDF](docs/Carta_agradecimiento_firmada_RappoLink.pdf) |
+| 📁 Video y carta del cliente | [Carpeta "Cliente - Video y carta - RappoLink"](https://drive.google.com/drive/folders/1O5xeiC-lNd6v_ZSNa7Btm0MeVnyFrYC1) |
+
+### Resultados de las pruebas con usuarios
+
+10 personas probaron la app desde la web y el APK y contestaron la encuesta (escala 1 a 7):
+
+| Dimensión | Promedio |
+|---|---|
+| Facilidad de uso | 5.97 |
+| Calidad de la información | 5.77 |
+| Calidad de la interfaz | 5.87 |
+| **Promedio general** | **5.87 / 7** |
+
+<p align="center">
+  <a href="docs/Analisis_Pruebas_RappoLink.pdf"><img src="docs/analisis-1.jpg" width="45%" alt="Análisis de pruebas con usuarios"></a>
+</p>
+
+### Carta de agradecimiento del cliente
+
+<p align="center">
+  <a href="docs/Carta_agradecimiento_firmada_RappoLink.pdf"><img src="docs/carta_firmada-1.jpg" width="45%" alt="Carta de agradecimiento, página 1"></a>
+  <a href="docs/Carta_agradecimiento_firmada_RappoLink.pdf"><img src="docs/carta_firmada-2.jpg" width="45%" alt="Carta de agradecimiento, página 2"></a>
+</p>
+
+> Firmada por el cliente. La firma del docente revisor se agrega al revisar la entrega.
+
 ## 🌐 Usar la app en línea (iPhone, Android y PC)
 
 **[Abrir RappoLink en el navegador](https://1225100392cgvr-cell.github.io/RappoLink/)**
